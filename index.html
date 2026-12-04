@@ -167,6 +167,15 @@
                 <a class="hover:text-brand-600 dark:hover:text-brand-400" href="#skills">Skills</a>
             </nav>
             <div class="flex items-center gap-2">
+                <div id="tools-menu-container" class="relative">
+                    <button id="tools-menu-btn" type="button" aria-expanded="false" aria-controls="tools-menu" class="flex h-10 items-center gap-2 rounded-full px-3 text-sm font-medium text-slate-600 hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800">
+                        Tools
+                        <i class="fa-solid fa-chevron-down text-xs" aria-hidden="true"></i>
+                    </button>
+                    <div id="tools-menu" class="absolute right-0 top-full z-50 mt-2 hidden min-w-48 rounded-lg border border-slate-200 bg-white p-1 shadow-lg dark:border-slate-700 dark:bg-slate-900">
+                        <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800" href="https://lucasseto.github.io/simple-pdf/" target="_blank" rel="noopener noreferrer">Simple PDF Editor</a>
+                    </div>
+                </div>
                 <a href="#contact" class="hidden rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-700 dark:bg-white dark:text-slate-950 dark:hover:bg-brand-100 sm:inline-flex">Get in touch <span class="ml-2" aria-hidden="true">↗</span></a>
                 <button id="theme-toggle" type="button" aria-label="Toggle color theme" class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800">
                     <i id="theme-icon" class="fa-solid fa-moon" aria-hidden="true"></i>
@@ -482,6 +491,29 @@
 
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileMenuButton = document.getElementById('mobile-menu-btn');
+        const toolsMenuContainer = document.getElementById('tools-menu-container');
+        const toolsMenu = document.getElementById('tools-menu');
+        const toolsMenuButton = document.getElementById('tools-menu-btn');
+        function closeToolsMenu() {
+            toolsMenu.classList.add('hidden');
+            toolsMenuButton.setAttribute('aria-expanded', 'false');
+        }
+        toolsMenuButton.addEventListener('click', () => {
+            const willOpen = toolsMenu.classList.contains('hidden');
+            toolsMenu.classList.toggle('hidden', !willOpen);
+            toolsMenuButton.setAttribute('aria-expanded', String(willOpen));
+        });
+        document.addEventListener('click', event => {
+            if (!toolsMenuContainer.contains(event.target)) closeToolsMenu();
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && !toolsMenu.classList.contains('hidden')) {
+                closeToolsMenu();
+                toolsMenuButton.focus();
+            }
+        });
+        toolsMenu.querySelector('a').addEventListener('click', closeToolsMenu);
+
         function closeMobileMenu() {
             mobileMenu.classList.add('hidden');
             mobileMenuButton.setAttribute('aria-expanded', 'false');
