@@ -70,39 +70,39 @@
             --accent: #aab6c2;
             color-scheme: dark;
         }
+        .dark #tools-menu {
+            background-color: var(--surface) !important;
+            border-color: var(--line) !important;
+        }
         body { background: var(--page) !important; color: var(--ink); }
         header { border-color: var(--line) !important; background: color-mix(in srgb, var(--page) 92%, transparent) !important; }
         header > div { max-width: 1440px; height: 76px; }
-        header a[aria-label="Lucas Seto home"] { letter-spacing: -.04em; }
-        header a[aria-label="Lucas Seto home"] > span:first-child {
-            width: 38px; height: 38px; border-radius: 50%; background: var(--ink) !important;
-            color: var(--page) !important; font-family: 'Inter', sans-serif; font-size: 11px;
-        }
+        header a[aria-label="Home"] { letter-spacing: -.04em; }
         header nav a { transition: color .2s ease; }
         header a[href="#contact"] { background: var(--ink) !important; color: var(--page) !important; border-radius: 3px !important; }
-        #home { background: var(--page); }
-        #home .grid-texture { display: none; }
-        #home > .absolute { display: none; }
-        #home > div.mx-auto { max-width: 1440px; min-height: min(760px, calc(100vh - 76px)); padding-top: clamp(72px, 11vh, 132px); padding-bottom: 96px; }
-        #home .mono:first-child { color: var(--muted) !important; letter-spacing: .12em; }
-        #home .mono:first-child span { background: var(--ink) !important; }
-        #home h1 { max-width: 900px; font-size: clamp(3.6rem, 8vw, 8.5rem); line-height: .94; letter-spacing: -.085em; font-weight: 600; color: var(--ink) !important; }
-        #home h1 span { color: var(--ink) !important; text-decoration: none; }
-        #home .max-w-2xl { color: var(--muted) !important; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.75; }
-        #home a.rounded-full { border-radius: 3px !important; box-shadow: none; }
-        #home a.bg-brand-600 { background: var(--ink) !important; color: var(--page) !important; }
-        #home a.border { background: transparent !important; border-color: var(--line) !important; color: var(--ink) !important; }
-        #home .mt-10.flex { color: var(--muted) !important; }
-        #about { max-width: 390px; }
-        #about > .absolute { display: none; }
-        #about > div.relative { border: 1px solid var(--line) !important; border-radius: 4px !important; background: var(--surface) !important; color: var(--ink) !important; box-shadow: none !important; }
-        #about > div.relative > .absolute { opacity: .04; }
-        #about .rounded-full { border-radius: 50%; }
-        #about .mono, #about .text-slate-400, #about .text-slate-300 { color: var(--muted) !important; }
-        #about .border-brand-400\/40, #about .border-brand-400\/60, #about .border-sky-400\/50, #about .border-violet-400\/40 { border-color: #aeb3b7 !important; }
-        #about .bg-brand-300 { background: #70777c !important; box-shadow: none !important; }
-        #about .border-slate-700 { border-color: var(--line) !important; }
-        #about h2 { color: var(--ink) !important; font-size: 1.7rem; letter-spacing: -.05em; }
+        .hero-section { background: var(--page); }
+        .hero-section .grid-texture { display: none; }
+        .hero-section > .absolute { display: none; }
+        .hero-section > div.mx-auto { max-width: 1440px; min-height: min(760px, calc(100vh - 76px)); padding-top: clamp(72px, 11vh, 132px); padding-bottom: 96px; }
+        .hero-section .mono:first-child { color: var(--muted) !important; letter-spacing: .12em; }
+        .hero-section .mono:first-child span { background: var(--ink) !important; }
+        .hero-section h1 { max-width: 900px; font-size: clamp(3.6rem, 8vw, 8.5rem); line-height: .94; letter-spacing: -.085em; font-weight: 600; color: var(--ink) !important; }
+        .hero-section h1 span { color: var(--ink) !important; text-decoration: none; }
+        .hero-section .max-w-2xl { color: var(--muted) !important; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.75; }
+        .hero-section a.rounded-full { border-radius: 3px !important; box-shadow: none; }
+        .hero-section a.bg-brand-600 { background: var(--ink) !important; color: var(--page) !important; }
+        .hero-section a.border { background: transparent !important; border-color: var(--line) !important; color: var(--ink) !important; }
+        .hero-section .mt-10.flex { color: var(--muted) !important; }
+        .about-card { max-width: 390px; }
+        .about-card > .absolute { display: none; }
+        .about-card > div.relative { border: 1px solid var(--line) !important; border-radius: 4px !important; background: var(--surface) !important; color: var(--ink) !important; box-shadow: none !important; }
+        .about-card > div.relative > .absolute { opacity: .04; }
+        .about-card .rounded-full { border-radius: 50%; }
+        .about-card .mono, .about-card .text-slate-400, .about-card .text-slate-300 { color: var(--muted) !important; }
+        .about-card .border-slate-700 { border-color: var(--line) !important; }
+        .about-card h2 { color: var(--ink) !important; font-size: 1.7rem; letter-spacing: -.05em; }
+        .headshot-frame { width: 230px; height: 275px; margin: 30px auto 34px; padding: 5px; border: 1px solid var(--line); background: var(--page); }
+        .headshot-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; filter: saturate(.78) contrast(.96); }
         #work, #skills { background: var(--page) !important; border-color: var(--line) !important; }
         #work > div, #experience > div, #skills > div { max-width: 1440px; }
         #work, #experience, #skills { scroll-margin-top: 90px; }
@@ -145,9 +145,9 @@
         dialog { border-radius: 4px !important; }
         @media (max-width: 767px) {
             header > div { height: 64px; }
-            #home > div.mx-auto { min-height: auto; padding-top: 70px; padding-bottom: 76px; }
-            #home h1 { font-size: clamp(3.4rem, 16vw, 6rem); }
-            #about { margin-top: 14px; }
+            .hero-section > div.mx-auto { min-height: auto; padding-top: 70px; padding-bottom: 76px; }
+            .hero-section h1 { font-size: clamp(3.4rem, 16vw, 6rem); }
+            .about-card { margin-top: 14px; }
             .project-art { min-height: 210px; }
             #work h2, #experience h2, #skills h2, #contact h2 { font-size: 2.75rem; }
         }
@@ -156,9 +156,8 @@
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white dark:bg-slate-950 dark:text-slate-100">
     <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-slate-50/90 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/85">
         <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-            <a href="#home" class="flex items-center gap-3 font-semibold tracking-tight text-slate-950 dark:text-white" aria-label="Lucas Seto home">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-sm font-bold text-brand-400 dark:bg-brand-500 dark:text-slate-950">LS</span>
-                <span>Lucas Seto</span>
+            <a href="#about" class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 transition hover:bg-slate-200 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Home">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
             </a>
             <nav class="hidden items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300 md:flex" aria-label="Main navigation">
                 <a class="hover:text-brand-600 dark:hover:text-brand-400" href="#about">About</a>
@@ -175,6 +174,7 @@
                     <div id="tools-menu" class="absolute right-0 top-full z-50 mt-2 hidden min-w-48 rounded-lg border border-slate-200 bg-white p-1 shadow-lg dark:border-slate-700 dark:bg-slate-900">
                         <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800" href="https://lucasseto.github.io/simple-pdf/" target="_blank" rel="noopener noreferrer">Simple PDF Editor</a>
                         <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800" href="https://plot-digitizer.streamlit.app/" target="_blank" rel="noopener noreferrer">Plot Digitizer</a>
+                        <a class="block rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800" href="https://lucasseto.github.io/cheat-sheet-editor/" target="_blank" rel="noopener noreferrer">Cheat Sheet Editor</a>
                     </div>
                 </div>
                 <a href="#contact" class="hidden rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-700 dark:bg-white dark:text-slate-950 dark:hover:bg-brand-100 sm:inline-flex">Get in touch <span class="ml-2" aria-hidden="true">↗</span></a>
@@ -198,7 +198,7 @@
     </header>
 
     <main>
-        <section id="home" class="relative isolate overflow-hidden">
+        <section id="about" class="hero-section relative isolate overflow-hidden">
             <div class="grid-texture absolute inset-0 -z-10 opacity-70"></div>
             <div class="absolute -right-36 -top-40 -z-10 h-[28rem] w-[28rem] rounded-full bg-brand-400/15 blur-3xl"></div>
             <div class="mx-auto grid max-w-7xl gap-12 px-4 pb-20 pt-20 sm:px-6 sm:pb-28 sm:pt-28 lg:grid-cols-[1.25fr_.75fr] lg:items-center lg:px-8">
@@ -223,19 +223,13 @@
                         <a class="transition hover:text-brand-700 dark:hover:text-brand-400" href="tel:+12488322708"><i class="fa-solid fa-phone mr-2 text-brand-600 dark:text-brand-400" aria-hidden="true"></i>248-832-2708</a>
                     </div>
                 </div>
-                <div id="about" class="relative mx-auto w-full max-w-md scroll-mt-24">
+                <div class="about-card relative mx-auto w-full max-w-md scroll-mt-24">
                     <div class="absolute -inset-4 rotate-3 rounded-[2rem] border border-brand-500/20"></div>
                     <div class="relative overflow-hidden rounded-[1.75rem] border border-slate-700 bg-slate-900 p-7 text-white shadow-2xl shadow-slate-900/20 sm:p-9">
                         <div class="absolute inset-0 grid-texture opacity-50"></div>
                         <div class="relative">
-                            <div class="mono flex items-center justify-between text-xs text-slate-400"><span>FIELD NOTES / 01</span><span>42° N · 83° W</span></div>
-                            <div class="my-12 flex h-40 items-center justify-center">
-                                <div class="relative flex h-36 w-36 items-center justify-center rounded-full border border-brand-400/40">
-                                    <div class="absolute h-24 w-36 rotate-45 rounded-[50%] border border-brand-400/60"></div>
-                                    <div class="absolute h-24 w-36 -rotate-45 rounded-[50%] border border-sky-400/50"></div>
-                                    <div class="absolute h-24 w-36 rounded-[50%] border border-violet-400/40"></div>
-                                    <span class="h-3 w-3 rounded-full bg-brand-300 shadow-[0_0_22px_8px_rgba(75,214,173,.35)]"></span>
-                                </div>
+                            <div class="headshot-frame">
+                                <img src="./nice%20headshot.jpeg" alt="Lucas Seto" loading="eager">
                             </div>
                             <p class="mono text-xs uppercase tracking-[.18em] text-brand-300">A little about me</p>
                             <h2 class="mt-3 text-2xl font-semibold tracking-tight">Materials, machines, molecules.</h2>
@@ -442,7 +436,7 @@
     <footer class="border-t border-slate-200 py-6 dark:border-slate-800">
         <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 text-sm text-slate-500 dark:text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
             <p>© <span id="year"></span> Lucas Seto</p>
-            <a href="#home" class="hover:text-brand-700 dark:hover:text-brand-400">Back to top ↑</a>
+            <a href="#about" class="hover:text-brand-700 dark:hover:text-brand-400">Back to top ↑</a>
         </div>
     </footer>
 
